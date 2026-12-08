@@ -1,71 +1,106 @@
+![Threads Post editorial cover](assets/threads-cover.jpg)
+
 # Threads Post
 
-Threads Post is an AI skill for creating Meta Threads content. It turns product information, notes, drafts, or media you already have into audience-specific post ideas and copy. It also produces supporting media when the available tools allow it.
+Turn a release note, customer question, or half-finished thought into a Meta Threads post that sounds like you. One portable AI skill covers eight editorial workflows, from finding an angle to learning from the replies. Draft in any language, dialect, or register your assistant supports. Drafting requires no API key.
 
-### Quick start
+[Install](#install) · [Explore the workflows](#eight-ways-to-use-it) · [Try a brief](#from-brief-to-post)
 
-Use Threads Post with Codex, Grok Build, Claude, DeepSeek, or any other AI assistant that can read or accept text instructions. Choose the setup that fits your tool.
+## Install
 
-1. **Tools with Agent Skills support** — Place the complete `threads-post` folder in the tool’s skills directory. Keep `SKILL.md`, `scripts/`, and `references/` in their relative locations. Invoke the skill using your platform’s syntax, such as `$threads-post` where supported.
-2. **Tools with project file access** — Open this repository and ask the assistant to read [SKILL.md](SKILL.md) first and consult [references/](references) as needed.
-3. **Chat-only tools** — Upload [SKILL.md](SKILL.md) or paste its contents into the chat. Include relevant reference files as needed and ask the assistant to follow the instructions.
+### Codex, Claude Code, Cursor, and other supported agents
 
-Provide product information, your target audience, and any existing assets. Request any language, dialect, script, or writing style for your output. Specify text, images, video, music, or a poll, or let the AI choose a format for the audience.
+With Node.js and npm installed, run this in your project and choose your agent when prompted:
 
-> $threads-post I want to promote an invoicing tool for freelancers. Write one version each for new freelancers, designers with regular clients, and small studios. Write in Cantonese. For each version, include the post copy, character count, suitable media, and one success metric. Use only the product features I provide.
+```sh
+npx skills add jasper-c-psc/threads-post-skills
+```
 
-### How the skill designs a post
+To select an agent directly, run the matching line:
 
-The skill reads the situation, audience, goal, available facts, and author’s voice before choosing an opening and format. A launch leads with what changed and who can use it. A tutorial gives the reader a usable step. A community question gives people a specific experience to respond with. A customer reply addresses the issue and states the next step the author can actually take.
+```sh
+# Codex
+npx skills add jasper-c-psc/threads-post-skills --agent codex
 
-You can also ask the skill to audit a draft, analyze an opening, adapt a newsletter or other long-form piece, or plan a week of posts. Share examples of your writing if you want the posts to match your voice.
+# Claude Code
+npx skills add jasper-c-psc/threads-post-skills --agent claude-code
 
-When a brief leaves out a detail that changes the post, the skill asks a focused question. It can also draft around missing details when there’s enough information to be useful.
+# Cursor
+npx skills add jasper-c-psc/threads-post-skills --agent cursor
+```
 
-### Audience and measurement
+The installer discovers the root [SKILL.md](SKILL.md). Start a session in the project and ask for a Threads post. [Skills CLI documentation](https://skills.sh/docs/cli)
 
-Give each post one primary audience. Adjust the angle for different use cases, needs, and stages of the buying journey. Share customer questions, existing Threads replies, or Insights data when available. If evidence is limited, the skill labels inferred audiences so you can validate them.
+### Grok Build and agents with project file access
 
-| Audience | Content angle | Success metric |
-| --- | --- | --- |
-| Freelancers sending their first invoice | A short post with a payment reminder template they can adapt | Relevant replies and views |
-| Studios tracking several projects | A carousel showing how to check the status of each invoice | Replies about the workflow or trackable product page visits |
-| Existing customers | A short, captioned video demonstrating a confirmed feature | Help page visits or replies about the feature |
+Clone the project, then open the resulting folder in Grok Build or another coding agent:
 
-Adapt the example features and assets to your product. Total views show the scale of exposure. Relevant replies, available audience data, and trackable actions help you assess whether you reached the intended audience.
+```sh
+git clone https://github.com/jasper-c-psc/threads-post-skills.git threads-post
+cd threads-post
+```
 
-### Supported formats and deliverables
+Paste this into the agent:
 
-| Format | Deliverables |
+```text
+Read SKILL.md in this project and use its references as needed. Help me turn my notes into a Threads post. Ask for the notes if I haven't provided them.
+```
+
+### ChatGPT, Claude, Grok chat, and DeepSeek
+
+For a workspace with skill uploads, create a ZIP containing the instructions, references, and character checker. Run this in a fresh directory using Git and zip:
+
+```sh
+git clone --depth 1 https://github.com/jasper-c-psc/threads-post-skills.git threads-post
+zip -r threads-post.zip threads-post/SKILL.md threads-post/references threads-post/scripts
+```
+
+In an eligible ChatGPT workspace, open **Plugins → Skills → Add → Upload from your computer**. In Claude, use the skill upload option when available. [ChatGPT Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+
+For an ordinary ChatGPT, Claude, Grok, or DeepSeek chat, attach the extracted `SKILL.md` and the reference files for your task, or paste their text. Then send:
+
+```text
+Follow the attached Threads Post instructions for this conversation. Write in my requested language. Use the facts I supply and give me a draft I can review.
+```
+
+## Eight ways to use it
+
+| Workflow | Try asking |
 | --- | --- |
-| Single post, thread, or text attachment | Ready-to-paste copy, reply order, and character counts |
-| Image or carousel | Images or a production brief, slide order, post copy, and alt text |
-| Short video | Storyboard, voiceover, captions, and a finished video when the tools and assets are available |
-| Music or audio | An original audio clip or a music brief. A cover image or waveform can turn audio into a video if support for audio-only posts is unconfirmed |
-| Poll | A question and options, with available settings checked in the composer |
+| Post writer | “Turn these launch notes into a post for existing customers. Lead with what changes for them.” |
+| Voice editor | “Here are two posts I wrote. Edit this draft to match their rhythm and keep my qualifiers.” |
+| Opening analysis | “Explain why this opening catches my attention. Try the technique with my own example.” |
+| Reply drafter | “Reply to this customer’s question. Use the confirmed workaround and leave out the unconfirmed release date.” |
+| Repurposer | “Turn this newsletter into one useful Threads post in written Cantonese. Keep the attribution.” |
+| Content planner | “I can post twice next week. Plan one tutorial and one question for independent designers.” |
+| Profile reviewer | “Review my bio and pinned post together. What would a first-time visitor think I offer?” |
+| Audience insights | “Compare these twelve posts. Which topics drew useful replies? Suggest one thing to test.” |
 
-Media output depends on the tools available in your environment. If the skill cannot generate an asset, it identifies what it can supply as a production draft. To have the AI publish a post, request publication explicitly and use an authorized Threads integration that supports the chosen format.
+## From brief to post
 
-### Character limits, threads, and recommendations
+![A notebook, edited slips of paper, and a finished post](assets/editorial-process.jpg)
 
-The main post and each reply can contain up to **500 characters**. A separate text attachment can contain up to **10,000 characters**. Use a single post when the idea fits. If you split it into a thread, give each reply a complete thought and include numbering and line breaks in the local character count. [Meta post specifications](https://about.fb.com/news/2023/07/introducing-threads-new-app-text-sharing/) · [Meta text attachments](https://about.fb.com/news/2025/09/attach-text-threads-posts-share-longer-perspectives/)
+**Brief** — “I design book covers. Clients send references but rarely say what they like. I now ask them to circle one detail. Write a tip for other designers.”
 
-Threads personalizes recommendations using signals such as reader interests, past interactions, and the post topic. Replies can also appear on their own in the feed. The skill introduces the topic up front, adds concrete information in each reply, and suggests a Topic or Community when relevant. Compare posts over the same time window when possible, using views, relevant replies, or other available metrics that match your goal. [Meta recommendations](https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/)
+**Draft**
 
-Use Python 3 to check character counts locally. The script uses UTF-16 code units for a conservative estimate. When close to the limit, check the count in the Threads composer.
+> Ask the client to circle one detail on each book cover they send you. A reference tells you which cover they like. The circle tells you whether they came for the lettering, the color, or the empty space.
+
+The skill uses the author’s own detail to choose an opening. For a reply, it can lead with the question being answered. For a carousel, it can turn each reference into a visual example. It can prepare alt text, captions, storyboards, audio briefs, and polls when the brief calls for them. Finished media depends on the tools available to the assistant.
+
+## Review and publish
+
+Each post or reply has a 500-character budget. Long text attachments have a separate 10,000-character budget. Check the exact text locally with Python 3:
 
 ```sh
 python3 scripts/check_length.py post.txt
 python3 scripts/check_length.py --attachment attachment.txt
 ```
 
-### Files and license
+The checker estimates length in UTF-16 units. Confirm near-limit drafts in the composer. Publishing requires approval of the final version and an authorized integration. Otherwise the skill returns copy and assets in posting order.
 
-- [SKILL.md](SKILL.md) describes the main workflow.
-- [Post design](references/post-design.md) maps common Threads situations to openings, formats, and reader actions.
-- [Audience planning](references/audiences.md) covers audience examples and measurement.
-- [Media production](references/media-production.md) covers deliverables for images, video, music, and polls.
-- [Recommendations](references/recommendations.md) summarizes Meta’s public ranking guidance.
-- [Design notes](references/design-notes.md) records the GitHub code references.
+## Inside the skill
+
+[Editorial workflow](SKILL.md) · [Post design](references/post-design.md) · [Audience planning](references/audiences.md) · [Media production](references/media-production.md) · [Recommendation evidence](references/recommendations.md) · [Design notes](references/design-notes.md)
 
 [MIT License](LICENSE) © 2026 Jasper Chang

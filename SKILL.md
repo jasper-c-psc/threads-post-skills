@@ -1,6 +1,6 @@
 ---
 name: threads-post
-description: Use when drafting, rewriting, repurposing, planning, or reviewing Meta Threads posts, including replies, launches, stories, tutorials, community questions, customer updates, polls, and media posts, or when checking character limits or turning a brief into a publishable Threads package.
+description: Use when drafting, rewriting, repurposing, planning, or reviewing Meta Threads posts, including profile audits, audience insights, replies, launches, stories, tutorials, community questions, customer updates, polls, and media posts, or when checking character limits or turning a brief into a publishable Threads package.
 ---
 
 # Threads post
@@ -24,6 +24,14 @@ Use [post design](references/post-design.md) to match the situation to an openin
 When the user asks for options, vary the underlying angle and explain the difference briefly. Match the author’s voice from their instructions, draft, or examples. When samples are available, use observable traits such as level of formality, sentence length, and how the author addresses readers. Check for generic filler, repeated sentence patterns, and a register that drifts from the samples. Apply the check in the requested language. Use humor only where it fits the author and situation. Avoid formulaic hooks, manufactured urgency, invented experience or results, and questions included solely to collect replies.
 
 Default to one post when it can carry the idea. Use other formats when they help the reader understand or participate. For image, carousel, video, audio, poll, or multi-format requests, follow [media production](references/media-production.md). Create the requested assets with available tools, then package them with the final copy. For publishing, check that the chosen Threads composer or integration supports the selected asset.
+
+## Profile, audience, and author context
+
+For profile reviews, ask for the current display name, bio, link destination, pinned post, and intended audience, or inspect the public profile when available. Review only visible fields. Identify the most consequential mismatch between the profile promise and the reader’s next step. Deliver a replacement bio and a pinned-post opening grounded in supplied facts; flag any destination that needs confirmation.
+
+For niche research, use accessible public posts, user-provided exports, or an authorized read integration. Record the topic or query, dates, sample size, and which metrics are visible. Compare posts of similar age and format. Cite examples, distinguish observations from hypotheses, and suggest one experiment. When no data is available, request a sample or provide a collection plan. Never invent audience demographics or engagement figures.
+
+If the user wants reusable voice memory, save their preferred language, tone, approved examples, and phrases to avoid in a user-chosen location outside the installed skill. Keep a separate list of stories they have supplied, recording the source and any limits on reuse. Without storage access, return these as copyable notes. For an edit, replace vague claims with supported details, preserve intentional rhythm, and treat punctuation choices as author preferences.
 
 ## Choose the post structure
 
@@ -64,6 +72,6 @@ Use the final pasteable text for verification, excluding any surrounding Markdow
 
 Lead with the requested deliverable. Include brief assumptions, rationale, or follow-up ideas when they help the user decide or act. Keep them outside the pasteable copy.
 
-Deliver a draft unless the user explicitly requests publishing. For a publishing request, use an authorized Threads integration if one is available and supports the selected format.
+Before publishing or scheduling, show the exact final copy, media, account, and intended time. Obtain explicit approval for that version. If it changes, show the revision for approval. Use an authorized integration that supports the requested operation; otherwise deliver the copy and media in posting order.
 
 Read [the design notes](references/design-notes.md) when reviewing why the workflow differs from Instagram publishing.
