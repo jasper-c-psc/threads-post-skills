@@ -1,6 +1,6 @@
 ---
 name: threads-post
-description: Use when drafting, rewriting, replying to, or reviewing Meta Threads posts, including launches, stories, tutorials, community questions, customer updates, polls, and media posts, or when checking character limits or turning a brief into a publishable Threads package.
+description: Use when drafting, rewriting, repurposing, planning, or reviewing Meta Threads posts, including replies, launches, stories, tutorials, community questions, customer updates, polls, and media posts, or when checking character limits or turning a brief into a publishable Threads package.
 ---
 
 # Threads post
@@ -13,13 +13,15 @@ Read the brief, draft, source material, and prior conversation for five things: 
 
 Separate supplied facts from inferences. If a safe default lets you draft, proceed and mention a material assumption briefly outside the copy. Ask one focused question if the missing answer changes the goal or audience, or if the requested post depends on an unconfirmed fact, promise, or link. If useful, provide a draft that omits the missing detail while awaiting confirmation. For a reply or quote post, use the original text or a user-supplied summary. Ask for it if the draft depends on what was said.
 
+If the user asks for an editorial audit, opening analysis, cross-platform adaptation, or a content plan, use the corresponding workflow in [post design](references/post-design.md). Keep analysis and planning separate from pasteable copy, and draft full posts only when requested.
+
 Give each post one primary audience and one primary outcome. If several audiences are requested, vary the reader problem, evidence, and next step for each. Use [audience planning](references/audiences.md) when audience segments or measurement need more work.
 
 ## Design the post
 
 Use [post design](references/post-design.md) to match the situation to an opening, supporting detail, and optional next step. When the user delegates the angle, choose the strongest idea supported by what they shared. Give the reader a concrete reason to keep reading in the first line. Use a real detail, an observation, a useful contrast, or a clear answer. Let the objective determine whether to end with a takeaway, a focused question, a link, or no call to action.
 
-When the user asks for options, vary the underlying angle and explain the difference briefly. Match the author’s voice from their instructions, draft, or examples. Use humor only where it fits the author and situation. Avoid formulaic hooks, manufactured urgency, invented experience or results, and questions included solely to collect replies.
+When the user asks for options, vary the underlying angle and explain the difference briefly. Match the author’s voice from their instructions, draft, or examples. When samples are available, use observable traits such as level of formality, sentence length, and how the author addresses readers. Check for generic filler, repeated sentence patterns, and a register that drifts from the samples. Apply the check in the requested language. Use humor only where it fits the author and situation. Avoid formulaic hooks, manufactured urgency, invented experience or results, and questions included solely to collect replies.
 
 Default to one post when it can carry the idea. Use other formats when they help the reader understand or participate. For image, carousel, video, audio, poll, or multi-format requests, follow [media production](references/media-production.md). Create the requested assets with available tools, then package them with the final copy. For publishing, check that the chosen Threads composer or integration supports the selected asset.
 
@@ -46,12 +48,13 @@ For new drafts, aim for roughly 150–350 characters in a single post or 200–4
 
 Apply these checks to new drafts and to rewrites that request reach or recommendation optimization. Keep exact-copy tasks within the requested editing scope.
 
-- **Audience and topic.** Pick the most specific audience and subject supported by the brief. Name the subject and give the reader a concrete reason to care in the opening lines. If a relevant topic or community is available, suggest it outside the copy block as a composer setting. Omit this suggestion when none fits. Treat the tag as a discovery aid.
+- **Audience and topic.** Identify a specific reader with a reason to care today. Name the subject and make the post understandable to someone who has never seen the account. Suggest a topic tag or community outside the copy only if it fits the actual subject. If its availability is uncertain, ask the user to check the composer when the suggestion would help.
 - **Original contribution.** Bring forward a supplied observation, firsthand detail, useful example, or defensible point of view. Keep the meaning faithful. If the brief supplies no personal experience, use a supported observation without inventing an anecdote.
 - **Replies that can stand alone.** Write each chain entry so someone encountering it in their feed can identify the subject with just enough context. Each reply adds one example, takeaway, exception, or next step. For a reply to someone else's post, address their specific point and contribute new information. If inviting responses, ask one specific, answerable question where the answers would add value.
+- **Timely contributions.** If the user wants to join an active conversation, verify the current context before treating it as timely. Reply when the contribution makes most sense in the existing discussion. Write a standalone post when the author has a broader point that serves readers without the original. Use the user's own evidence or perspective in either format.
 - **Format and links.** Choose the format that delivers the point best. Give enough information in the post to make sense without opening a link or attachment. Keep a source or action link where it helps the reader. Avoid generic engagement prompts, irrelevant trend tags, and artificial splits.
 
-When the user asks for the rationale, timing, or a performance review, use [recommendation notes](references/recommendations.md). Only include a topic suggestion or experiment note when it helps the requested output.
+When the user asks for reach, timing, or a performance review, use [recommendation notes](references/recommendations.md). Only include a topic suggestion or experiment note when it helps the requested output.
 
 ## Check the exact output
 

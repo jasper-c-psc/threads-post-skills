@@ -18,6 +18,8 @@ Provide product information, your target audience, and any existing assets. Requ
 
 The skill reads the situation, audience, goal, available facts, and author’s voice before choosing an opening and format. A launch leads with what changed and who can use it. A tutorial gives the reader a usable step. A community question gives people a specific experience to respond with. A customer reply addresses the issue and states the next step the author can actually take.
 
+You can also ask the skill to audit a draft, analyze an opening, adapt a newsletter or other long-form piece, or plan a week of posts. Share examples of your writing if you want the posts to match your voice.
+
 When a brief leaves out a detail that changes the post, the skill asks a focused question. It can also draft around missing details when there’s enough information to be useful.
 
 ### Audience and measurement
