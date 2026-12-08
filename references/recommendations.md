@@ -14,6 +14,6 @@ Use supplied Threads Insights or an authorized integration. Pick the outcome bef
 
 For notes that say a Hong Kong freelancer started asking clients for three reference designs and found that feedback became more specific, open with the concrete change:
 
-> 做 freelance 設計，我而家開工前會請客畀 3 張參考圖，再問佢：「每張邊一點最啱你？」講到字體、疏密或者顏色之後，feedback 就少咗停留喺「想高級啲」。
+> Before I start a freelance design project, I ask the client for three references and then ask what they like about each one. Once we talk about typography, spacing, or color, the feedback gets more specific than “make it look more premium.”
 
 If the brief contains a concrete example of how to resolve conflicting references, add it as a self-contained reply about conflicting design references. Suggest a relevant design topic in the composer if one is available.

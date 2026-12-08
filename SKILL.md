@@ -1,11 +1,11 @@
 ---
 name: threads-post
-description: Plan, create, and optimize content for Meta Threads reach and conversation across distinct audiences and customer segments. Use for Threads 起稿、拆帖、驗字數、圖文、短片、音樂, polls, or turning a brief into a ready-to-publish Threads package.
+description: Plan, create, and optimize content for Meta Threads reach and conversation across distinct audiences and customer segments. Use for drafting posts and threads, checking character counts, planning media and polls, or turning a brief into a ready-to-publish Threads package.
 ---
 
 # Threads post
 
-Turn the user's notes, source text, or draft into ready-to-paste Meta Threads copy and requested media. Match the user's requested language and register. For Cantonese input, default to natural written Cantonese in Traditional Chinese. Preserve names, figures, claims, links, and the author's degree of certainty.
+Turn the user's notes, source text, or draft into ready-to-paste Meta Threads copy and requested media. Write in any language the user requests. Match their requested dialect, script, and register, and provide multiple language versions when requested. If the user does not specify an output language, use the language of their request. For Cantonese, default to natural written Cantonese in Traditional Chinese. Preserve names, figures, claims, links, and the author's degree of certainty.
 
 ## Identify the audience
 
