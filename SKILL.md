@@ -1,19 +1,27 @@
 ---
 name: threads-post
-description: Plan, create, and optimize content for Meta Threads reach and conversation across distinct audiences and customer segments. Use for drafting posts and threads, checking character counts, planning media and polls, or turning a brief into a ready-to-publish Threads package.
+description: Use when drafting, rewriting, replying to, or reviewing Meta Threads posts, including launches, stories, tutorials, community questions, customer updates, polls, and media posts, or when checking character limits or turning a brief into a publishable Threads package.
 ---
 
 # Threads post
 
 Turn the user's notes, source text, or draft into ready-to-paste Meta Threads copy and requested media. Write in any language the user requests. Match their requested dialect, script, and register, and provide multiple language versions when requested. If the user does not specify an output language, use the language of their request. For Cantonese, default to natural written Cantonese in Traditional Chinese. Preserve names, figures, claims, links, and the author's degree of certainty.
 
-## Identify the audience
+## Understand the situation
 
-Give each post one primary audience. When the brief targets several customer groups or asks to reach new audiences, use [audience planning](references/audiences.md) to map each group to its own angle, format, and success measure. Use supplied customer evidence and label unsupported segment assumptions. For a single-audience brief, go straight to drafting.
+Read the brief, draft, source material, and prior conversation for five things: what prompted the post, what the user wants to happen, who will read it and what they already know, what the author can substantiate, and any limits on voice, format, facts, or calls to action. Preserve the scope of the request. If the user wants exact copy or only a length check, skip the editorial workflow and go to the output check.
 
-## Choose the content format
+Separate supplied facts from inferences. If a safe default lets you draft, proceed and mention a material assumption briefly outside the copy. Ask one focused question if the missing answer changes the goal or audience, or if the requested post depends on an unconfirmed fact, promise, or link. If useful, provide a draft that omits the missing detail while awaiting confirmation. For a reply or quote post, use the original text or a user-supplied summary. Ask for it if the draft depends on what was said.
 
-Use the brief to identify the audience, topic, and goal: reach, conversation, or a specific action. Infer reasonable defaults when the brief is sparse. If the user delegates the format, pick one primary format based on what best conveys the idea. For image, carousel, video, audio, poll, or multi-format requests, follow [media production](references/media-production.md). Create the requested assets with available tools, then package them with the final copy. For publishing, check that the chosen Threads composer or integration supports the selected asset.
+Give each post one primary audience and one primary outcome. If several audiences are requested, vary the reader problem, evidence, and next step for each. Use [audience planning](references/audiences.md) when audience segments or measurement need more work.
+
+## Design the post
+
+Use [post design](references/post-design.md) to match the situation to an opening, supporting detail, and optional next step. When the user delegates the angle, choose the strongest idea supported by what they shared. Give the reader a concrete reason to keep reading in the first line. Use a real detail, an observation, a useful contrast, or a clear answer. Let the objective determine whether to end with a takeaway, a focused question, a link, or no call to action.
+
+When the user asks for options, vary the underlying angle and explain the difference briefly. Match the author’s voice from their instructions, draft, or examples. Use humor only where it fits the author and situation. Avoid formulaic hooks, manufactured urgency, invented experience or results, and questions included solely to collect replies.
+
+Default to one post when it can carry the idea. Use other formats when they help the reader understand or participate. For image, carousel, video, audio, poll, or multi-format requests, follow [media production](references/media-production.md). Create the requested assets with available tools, then package them with the final copy. For publishing, check that the chosen Threads composer or integration supports the selected asset.
 
 ## Choose the post structure
 
@@ -49,7 +57,9 @@ When the user asks for the rationale, timing, or a performance review, use [reco
 
 With a terminal, pipe each final body to `python3 <skill-dir>/scripts/check_length.py` or pass the path to a UTF-8 plain-text file containing the exact body. Use `--attachment` for the attachment only. The checker counts UTF-16 units as a conservative local budget, including spaces, URLs, emoji, numbering and line breaks. Meta's published character limits do not specify a Unicode counting algorithm in the cited announcements. Treat local counts as estimates, and use the Threads composer as the final check for ambiguous or near-limit text.
 
-Use the final pasteable text for verification, excluding any surrounding Markdown fences or outside labels. Keep intentional whitespace. When terminal access is unavailable, keep comfortable headroom and label counts as estimates. If a check exceeds the budget, tighten or resplit and check the changed draft again.
+Use the final pasteable text for verification, excluding any surrounding Markdown fences or outside labels. Keep intentional whitespace. When terminal access is unavailable, keep comfortable headroom and label counts as estimates. If a check exceeds the budget and edits are within scope, tighten or resplit and check the changed draft again. For exact-copy or count-only requests, report the overage and preserve the supplied body.
+
+Lead with the requested deliverable. Include brief assumptions, rationale, or follow-up ideas when they help the user decide or act. Keep them outside the pasteable copy.
 
 Deliver a draft unless the user explicitly requests publishing. For a publishing request, use an authorized Threads integration if one is available and supports the selected format.
 

@@ -14,6 +14,12 @@ Provide product information, your target audience, and any existing assets. Requ
 
 > $threads-post I want to promote an invoicing tool for freelancers. Write one version each for new freelancers, designers with regular clients, and small studios. Write in Cantonese. For each version, include the post copy, character count, suitable media, and one success metric. Use only the product features I provide.
 
+### How the skill designs a post
+
+The skill reads the situation, audience, goal, available facts, and author’s voice before choosing an opening and format. A launch leads with what changed and who can use it. A tutorial gives the reader a usable step. A community question gives people a specific experience to respond with. A customer reply addresses the issue and states the next step the author can actually take.
+
+When a brief leaves out a detail that changes the post, the skill asks a focused question. It can also draft around missing details when there’s enough information to be useful.
+
 ### Audience and measurement
 
 Give each post one primary audience. Adjust the angle for different use cases, needs, and stages of the buying journey. Share customer questions, existing Threads replies, or Insights data when available. If evidence is limited, the skill labels inferred audiences so you can validate them.
@@ -54,6 +60,7 @@ python3 scripts/check_length.py --attachment attachment.txt
 ### Files and license
 
 - [SKILL.md](SKILL.md) describes the main workflow.
+- [Post design](references/post-design.md) maps common Threads situations to openings, formats, and reader actions.
 - [Audience planning](references/audiences.md) covers audience examples and measurement.
 - [Media production](references/media-production.md) covers deliverables for images, video, music, and polls.
 - [Recommendations](references/recommendations.md) summarizes Meta’s public ranking guidance.
