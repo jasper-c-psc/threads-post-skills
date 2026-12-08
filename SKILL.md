@@ -17,6 +17,8 @@ If the user asks for an editorial audit, opening analysis, cross-platform adapta
 
 Give each post one primary audience and one primary outcome. If several audiences are requested, vary the reader problem, evidence, and next step for each. Use [audience planning](references/audiences.md) when audience segments or measurement need more work.
 
+For story interviews, FAQ synthesis, launches, event coverage, poll follow-ups, localization, accessibility, claim checks, reply triage, corrections, and experiments, consult [editorial tasks](references/editorial-tasks.md). Use the requested deliverable to choose the workflow, even if the user describes only the situation. For example, “everyone keeps asking the same thing” calls for an FAQ when the goal is a reusable answer, or reply triage when individual people need responses.
+
 ## Design the post
 
 Use [post design](references/post-design.md) to match the situation to an opening, supporting detail, and optional next step. When the user delegates the angle, choose the strongest idea supported by what they shared. Give the reader a concrete reason to keep reading in the first line. Use a real detail, an observation, a useful contrast, or a clear answer. Let the objective determine whether to end with a takeaway, a focused question, a link, or no call to action.

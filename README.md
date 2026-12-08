@@ -2,9 +2,9 @@
 
 # Threads Post
 
-Turn a release note, customer question, or half-finished thought into a Meta Threads post that sounds like you. One portable AI skill covers eight editorial workflows, from finding an angle to learning from the replies. Draft in any language, dialect, or register your assistant supports. Drafting requires no API key.
+Turn a release note, customer question, or half-finished thought into a Meta Threads post that sounds like you. One portable AI skill helps you find stories, draft posts, manage conversations, and learn from the results. Draft in any language, dialect, or register your assistant supports. Drafting requires no API key.
 
-[Install](#install) · [Explore the workflows](#eight-ways-to-use-it) · [Try a brief](#from-brief-to-post)
+[Install](#install) · [Explore the workflows](#ways-to-use-it) · [Try a brief](#from-brief-to-post)
 
 ## Install
 
@@ -63,7 +63,7 @@ For an ordinary ChatGPT, Claude, Grok, or DeepSeek chat, attach the extracted `S
 Follow the attached Threads Post instructions for this conversation. Write in my requested language. Use the facts I supply and give me a draft I can review.
 ```
 
-## Eight ways to use it
+## Ways to use it
 
 | Workflow | Try asking |
 | --- | --- |
@@ -75,6 +75,25 @@ Follow the attached Threads Post instructions for this conversation. Write in my
 | Content planner | “I can post twice next week. Plan one tutorial and one question for independent designers.” |
 | Profile reviewer | “Review my bio and pinned post together. What would a first-time visitor think I offer?” |
 | Audience insights | “Compare these twelve posts. Which topics drew useful replies? Suggest one thing to test.” |
+
+### When the brief goes beyond a single post
+
+| What you have | What to ask for | What you get |
+| --- | --- | --- |
+| A notebook full of observations | “Find the strongest story for new designers.” | Ranked angles grounded in your notes |
+| An experience you struggle to explain | “Interview me about the launch, one question at a time.” | A first-person draft in your voice |
+| Repeated customer questions | “Turn these replies into a public FAQ.” | Grouped questions and a publishable answer |
+| An upcoming launch | “Plan our announcement and follow-up for existing customers.” | Staged drafts tied to confirmed milestones |
+| An event agenda | “Prepare a preview, live update template, and recap outline.” | An event coverage kit |
+| A product decision | “Design a poll and show how to report the result.” | Poll copy and a follow-up outline |
+| One message for two markets | “Adapt this for Hong Kong and UK readers.” | Localized versions with separate character checks |
+| A carousel or video | “Make this understandable without seeing the cards or hearing the audio.” | Alt text, captions, or specific accessibility edits |
+| A draft full of claims | “Check which claims our sources actually support.” | An evidence review and unresolved questions |
+| A busy comment thread | “Which replies need a public answer, and which need a private follow-up?” | A prioritized response queue |
+| A published mistake | “We gave the wrong date. Draft the correction.” | A clear correction and any reader action |
+| Two plausible openings | “Help me test which opening attracts useful replies.” | Two variants and a measurement plan |
+
+[Read the workflow instructions](references/editorial-tasks.md)
 
 ## From brief to post
 
